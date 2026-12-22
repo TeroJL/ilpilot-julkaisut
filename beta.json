@@ -1,0 +1,16 @@
+{
+ "kanava": "beta",
+ "versio": "1.1.2",
+ "vahintaan": "0.0.0",
+ "piiri": "esp32s3",
+ "url": "https://github.com/TeroJL/ilpilot-julkaisut/releases/download/v1.1.2/ILPilot-1.1.2.bin",
+ "koko": 1518048,
+ "sha256": "d2d33dd6dcf96bff0d80662c0d555f91b19cbcfc9ac69564a1fff57362abb663",
+ "julkaistu": "2026-12-22",
+ "muutokset": [
+  "Testijulkaisu beta-kanavaan",
+  "Päivitykset palvelimelta ja allekirjoituksen tarkistus"
+ ],
+ "avain": 0,
+ "allekirjoitus": "MwH0WUjLFHFK7ICQxOsqDpYLeDN1QI3OfnEmJFkl6sjrA35A/1UqVLIBjJCIgtmyqcbf68Onb0nJ/wmJ6Hr05w=="
+}
