@@ -1,16 +1,15 @@
 {
  "kanava": "beta",
- "versio": "1.1.2",
+ "versio": "1.1.3",
  "vahintaan": "0.0.0",
  "piiri": "esp32s3",
- "url": "https://github.com/TeroJL/ilpilot-julkaisut/releases/download/1.1.2/ILPilot-1.1.2.bin",
+ "url": "https://github.com/TeroJL/ilpilot-julkaisut/releases/download/1.1.3/ILPilot-1.1.3.bin",
  "koko": 1518048,
- "sha256": "d2d33dd6dcf96bff0d80662c0d555f91b19cbcfc9ac69564a1fff57362abb663",
+ "sha256": "5b6a9cb87014ae8747cf0edb13ef0fd4a4b8ba07d709cc28ffeac85a0f5bec07",
  "julkaistu": "2026-12-22",
  "muutokset": [
-  "Testijulkaisu beta-kanavaan",
-  "Päivitykset palvelimelta ja allekirjoituksen tarkistus"
+  "Automaattisen asennuksen testi"
  ],
  "avain": 0,
- "allekirjoitus": "VlVoNCgeysBRU7lJbrX65YS1gqHAySmS6OFBiTty3a42GT8qRy6u66FP3S1UZ+bilAfGFzI4skbt4qKUxmYyOw=="
+ "allekirjoitus": "lRjTXNLqiG/F1cwK19r8nBFxn5ihf+IjzZAtpb2MuOfDaQ0sdXWJ8aveIFMWYZ21u2JxWyXLDnf9Ri3C22iSZg=="
 }
