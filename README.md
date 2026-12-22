@@ -21,10 +21,11 @@ Manifestit ja julkaisut tekee julkaisutyökalu `julkaise.py`. Älä muokkaa mani
 
 ## Julkaisu (julkaisijalle)
 
-1. Arduino IDE: **Sketch → Export Compiled Binary** (XIAO ESP32-S3, Default with spiffs).
-2. `python julkaise.py --versio 1.0.1 --kanava vakaa --muutokset muutokset.txt build\...\ESP32-GREE.ino.bin`
-3. Työkalu tekee allekirjoitetun tiedoston `ILPilot-1.0.1.bin` ja päivitetyn manifestin.
-4. GitHub: **Releases → Draft a new release**, tagi `v1.0.1`, liitä `ILPilot-1.0.1.bin`. Tarkista ja julkaise.
-5. Lataa päivitetty `vakaa.json` (tai `beta.json`) tähän repoon. Laitteet näkevät uuden version seuraavassa yötarkistuksessa.
+1. Nosta versio (`version.h`: `ILPILOT_VERSION`) ja käännä. Arduino IDE: **Sketch → Export Compiled Binary** (XIAO ESP32-S3, Default with spiffs).
+2. `python julkaise.py julkaise build\...\ESP32-GREE.ino.bin --kanava beta --muutokset muutokset.txt`
+   (versio luetaan ohjelmatiedostosta; muutokset.txt: yksi muutos per rivi)
+3. Työkalu tekee kansioon `julkaisu` allekirjoitetun tiedoston `ILPilot-<versio>.bin` ja manifestin `beta.json` (tai `vakaa.json`).
+4. GitHub: **Releases → Draft a new release**, tagi `v<versio>`, liitä `ILPilot-<versio>.bin`. Beta-julkaisuun ruksi *Set as a pre-release*. Tallenna luonnoksena, tarkista ja julkaise.
+5. Lataa manifesti tähän repoon (**Add file → Upload files**) vasta, kun julkaisu on julkaistu. Laitteet näkevät uuden version seuraavassa tarkistuksessa.
 
 Julkaisu tehdään aina ensin luonnoksena. Muuttumattoman julkaisun versionumeroa ei voi käyttää uudelleen.
